@@ -1,8 +1,8 @@
 # Kiln Assembly (`gld-kiln-asm`)
 
-`gld-kiln-asm` is a from-scratch **pure x86-64 Assembly (GNU `as`, Intel syntax)** implementation of the **Kiln Wire Format, Version 2** ([Normative Specification](https://leo-gan.github.io/gld-kiln/spec/)). A single `Makefile` build switch (`MODE=nolibc` vs `MODE=cabi`) wraps the same register-pinned codec kernels in either a zero-libc static Linux ELF binary or a System V AMD64 static library (`libkiln_asm.a`), establishing the bare-metal hardware floor alongside the other 11 Kiln language ports.
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
 
-[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, history, and cross-language benchmarks.
+`gld-kiln-asm` is a from-scratch **pure x86-64 Assembly (GNU `as`, Intel syntax)** implementation of the **Kiln Wire Format, Version 2** ([Normative Specification](https://leo-gan.github.io/gld-kiln/spec/)). A single `Makefile` build switch (`MODE=nolibc` vs `MODE=cabi`) wraps the same register-pinned codec kernels in either a zero-libc static Linux ELF binary or a System V AMD64 static library (`libkiln_asm.a`), establishing the bare-metal hardware floor alongside the other 11 Kiln language ports.
 
 ## Specification & Artifact Summary
 

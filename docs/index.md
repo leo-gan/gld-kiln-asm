@@ -1,5 +1,7 @@
 # Kiln Assembly (`gld-kiln-asm`)
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 `gld-kiln-asm` is a from-scratch **pure x86-64 Assembly (GNU `as`, Intel syntax)** implementation of the **Kiln Wire Format, Version 2**. It pairs register-pinned Assembly codec kernels with an experimental `MODE` build switch (`MODE=nolibc` vs `MODE=cabi`) to measure the bare-metal hardware floor, System V C-ABI boundary cost, and allocator overhead against an apples-to-apples `gcc -O3 -march=native` reference.
 
 ## Summary
